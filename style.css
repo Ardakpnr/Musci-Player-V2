@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;1,100&display=swap');
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #463f3f;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.text-wrapper {
+    height: 30px;
+}
+
+.music.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    background-color: #303030;
+    z-index: 1;
+}
+
+.progress {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(6px);
+    border-radius: 10px;
+    overflow: hidden;
+    height: 10px;
+}
+
+.progress-bar {
+    background-color: #fff !important;
+    /* ilerleyen kısım beyaz */
+    box-shadow: none !important;
+    border: none !important;
+    opacity: 0.85;
+}
+
+.progress-bar {
+    background-color: #fff !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+
+.play-list-btn {
+    background-color: rgba(0, 0, 0, 0.0);
+    color: white;
+}
+.play-list-btn:hover {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.number-icon-wrapper .play-icon {
+    display: none;
+}
+.play-list-btn:hover .play-icon {
+    display: inline;
+}
+.play-list-btn:hover .track-number {
+    display: none;
+}
+
+#card2 {
+    transform: translateX(100%);
+    transition: transform 0.5s ease;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 25rem;
+    height: 100%;
+    background-color: #444;
+    padding: 20px;
+    box-sizing: border-box;
+    z-index: 0;
+}
+
+#card2.active {
+    transform: translateX(0);
+    z-index: 0;
+}
+.ms-auto{
+    font-size:12px;
+}
